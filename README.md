@@ -190,3 +190,10 @@ A list of Sandbox in the agentic coding era (ordered by popularity)
 
 - [GitHub](https://github.com/ariacomputecompany/quilt-core)
 - Open source (MIT/Apache-2.0), self-hosted.
+
+## [Project ALICE](https://github.com/Perry2004/project-alice)
+
+⭐ Open source (MIT), self-hosted · Linux microVM + declarative fake internet
+
+- [GitHub](https://github.com/Perry2004/project-alice)
+- Drop an AI agent into a world you composed: real Linux microVM with host-side DNS/HTTP/TLS world gateway and session trace viewer. Open source (MIT), self-hosted.
